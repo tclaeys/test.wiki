@@ -1,6 +1,6 @@
 #CSS
 
-Table of content:
+Table of contents:
 
 [TOC]
 
