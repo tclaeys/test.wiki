@@ -4,22 +4,12 @@ TOC:
 
 - Target audience
 	- Any FE developer within Digital on PIL (i.e. AEM, Hybris, Eloqua, Salesforce)
-- [Responsive](responsive.md)
-	- Mobile first
-	- Images
+- [Responsive](Responsive)
 - HTML5
 	- Best practices
-- [Javascript](javascript.md)
-	- Style
-	- Best practices
-	- jQuery
-	- Tools
-- [CSS](css.md)
-	- Style
-	- Best practices
-	- Tools
+- [Javascript](Javascript)
+- [CSS](CSS)
 - Webfonts
-- [Widgets](widgets.md)
-- [Performance](performance.md)
-- [Supported browser and devices](supported-browsers-devices.md)
-
+- [Widgets](Widgets)
+- [Performance](Performance)
+- [Supported browser and devices](Device-and-browser-support)
