@@ -1,9 +1,5 @@
 #CSS
 
-Table of contents:
-
-[TOC]
-
 ##Style guide
 
 ### Introduction
