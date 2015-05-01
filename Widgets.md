@@ -1,8 +1,6 @@
 #Widgets
 
 ##Introduction
-This document provides extra guidelines on top of the existing Front-end coding guidelines.
-
 When creating an UI (widget) solution for integration at a wide scale of websites, be aware that you don't own the page: 
 
  - Don't make any assumptions about the page code.
