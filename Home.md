@@ -1,15 +1,9 @@
-# Philips Digital front-end guidelines
+# Philips Digital front-end coding guidelines
 
-TOC:
-
-- Target audience
-	- Any FE developer within Digital on PIL (i.e. AEM, Hybris, Eloqua, Salesforce)
+Table of content:
 - [Responsive](Responsive)
-- HTML5
-	- Best practices
 - [Javascript](Javascript)
 - [CSS](CSS)
-- Webfonts
 - [Widgets](Widgets)
 - [Performance](Performance)
 - [Supported browser and devices](Device-and-browser-support)
