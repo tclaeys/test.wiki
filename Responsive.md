@@ -1,7 +1,5 @@
 #Responsive
 
-Table of content:
-
 ##Introduction
 
 ##HTML5
