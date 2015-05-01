@@ -1,9 +1,5 @@
 #Performance
 
-Table of content:
-
-[TOC]
-
 ##Introduction
 This document provides performance standards and guidelines.
 
