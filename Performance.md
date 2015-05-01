@@ -1,8 +1,6 @@
 #Performance
 
 ##Introduction
-This document provides performance standards and guidelines.
-
 Webpages are getting more complex due to responsive webdesign, providing end-users a rich experience,  device/resolution agnostic, from a single code base. Therefore it's key to take performance into account directly from the start of a project, at the creative/design phase.
 
 ##Baseline
