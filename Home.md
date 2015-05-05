@@ -6,4 +6,4 @@ Table of content:
 - [CSS](CSS)
 - [Widgets](Widgets)
 - [Performance](Performance)
-- [Supported browser and devices](Device-and-browser-support)
+- [Device and browser support](Device-and-browser-support)
