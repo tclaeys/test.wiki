@@ -230,7 +230,7 @@ This style guide is created to enforce a consistent single person coding style f
 - JSHint
 	- TODO: add link to the Philips JSHINT profile.
 - Sonar
-	- TODO: add link to the Philips Sonar Javascript profile.
+	- [Philips Sonar Javascript profile](https://github.com/tclaeys/test/blob/master/quality-profiles/sonar-philips-javascript-profile.xml).
 - JSCS 
 	- TODO: add link to Philips Javascript Code Style plugin
 	- https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8
