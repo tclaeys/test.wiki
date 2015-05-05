@@ -227,16 +227,17 @@ This style guide is created to enforce a consistent single person coding style f
 
 ### Quality tools
 
-- JSHint
-	- [Philips JSHint profile](https://github.com/tclaeys/test/blob/master/quality-profiles/philips.jshintrc.json)
-- Sonar
-	- [Philips Sonar Javascript profile](https://github.com/tclaeys/test/blob/master/quality-profiles/sonar-philips-javascript-profile.xml).
-- JSCS 
-	- [Philips Javascript Code Style profile](https://github.com/tclaeys/test/blob/master/quality-profiles/philips.jscsrc.json)
-	- https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8
-	- http://jscs.info/overview.html
-- .EditorConfig
-	- TODO: add link to the Philips .EditorConfig file.
+- Code linters:
+	- Sonar (Default)
+		- [Philips Sonar Javascript profile](https://github.com/tclaeys/test/blob/master/quality-profiles/sonar-philips-javascript-profile.xml).
+	- JSHint
+		- [Philips JSHint profile](https://github.com/tclaeys/test/blob/master/quality-profiles/philips.jshintrc.json)   
+- Code style:
+	- JSCS 
+		- [Philips Javascript Code Style profile](https://github.com/tclaeys/test/blob/master/quality-profiles/philips.jscsrc.json)
+		- Auto formatting in IDE or CLI is possible: https://medium.com/@addyosmani/auto-formatting-javascript-code-style-fe0f98a923b8
+	- .EditorConfig
+		- TODO: add link to the Philips .EditorConfig file.
 
 ##Best practices
 
