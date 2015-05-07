@@ -1,8 +1,5 @@
 #Javascript
 
-**QUESTION**:
-*Shall we refer to an existing style guide (Airbnb/jQuery/Google)? Or do we create our own? I'm a little hesitant to link to existing style guides and setting that as our standard.. What if they stop to exist / 404 links? What do you think? I've started setting up our own.*
-
 ##ES5 Style guide
 
 ### Introduction
