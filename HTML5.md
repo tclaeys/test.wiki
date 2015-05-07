@@ -22,7 +22,7 @@
 			<h2>Second header</h2>
 		</section>
 
-- Microformats and schema.org.
+- Add structure to your content using microdata markup. Use preferred [schema.org vocabulary](http://www.schema.org). 
 - Use only those parts of HTML5 that are unobtrusive and have fall backs. > Put reference to feature detection.
 - Validation. > Put link to W3 HTML5 validator.
 
