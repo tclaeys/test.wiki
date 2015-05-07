@@ -13,13 +13,13 @@ KPI         | Value     | Description
 start-render| `<2`      | Time (in seconds) it takes to render the first pixel on the screen.
 speed-index | `<3000`   | The speed index is the average time at which visible parts of the page are displayed.  It is expressed in milliseconds and dependent on size of the view port. 
 page-load   | `<6`      | The time (in seconds) it takes the page to load completely (based on DOM page load fire event).
-page-speed  | `>85`     | Page speed analysis result number for good performance.  
+page-speed  | `>85`     | Page speed **desktop** analysis result number for good performance.
 
 
-##Best practises
+##Best practices
 - Optimize your page for rendering and interactive state of content above-the-fold.
 - Apply [14 rules for faster loading websites](http://stevesouders.com/hpws/rules.php).
 
-##Resources
+##Tools
 - [Webpagetest](http://www.webpagetest.org/)
 - [Page speed](https://developers.google.com/speed/pagespeed/)
