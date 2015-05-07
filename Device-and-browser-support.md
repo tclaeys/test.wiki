@@ -34,7 +34,7 @@ The following browsers are tested:
 - IE (8 / 9 / 11) 
 - Google Chrome (latest) 
 - Mozilla Firefox (latest) 
-**- Safari on Windows 7 (latest)** 
+- **Safari on Windows 7 (latest)** 
 
 The following devices are tested: 
 - iPhone 5 (iOS 8.0.2) 
