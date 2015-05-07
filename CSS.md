@@ -42,12 +42,23 @@ This style guide is created to enforce a consistent single person coding style f
 		}
 	
 ### Comments
-- TODO
+- Use small **meaningful** comments using `/* */` notation on top of the code. Do not use trailing comments. 
+	
+		/* bad */
+		.block { 
+			display: inline-block;
+			margin-left: -4px;		/* Required to remove in-between inline-block element white-space issue. */
+		} 
+
+		/* good */
+		.block { 
+			display: inline-block;
+			/* Required to remove in-between inline-block element white-space issue. */
+			margin-left: -4px;
+		} 
 
 ### Quality tools
 
-- Sonar
-	- TODO: check if there is a CSS plugin available
 - .EditorConfig
 	- TODO: add link to the Philips .EditorConfig file.
 
