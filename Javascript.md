@@ -5,7 +5,7 @@
 ### Introduction
 This style guide is created to enforce a consistent single person coding style for Javascript in a project. **New projects** should adhere to this style unless the project demands a different style due to vendor / framework related code. Key is always to be consistent with the style of the project code.
 
-###Name conventions
+###Naming conventions
 
 - Use **camelCase** when naming objects, functions, and instances.
 
@@ -27,7 +27,6 @@ This style guide is created to enforce a consistent single person coding style f
 ###White space
 
  - Use indents set to **4 spaces**.
- - TODO: *Do we need to be strict about spaces around expressions?*
 
 ###Strings
 
@@ -108,7 +107,7 @@ This style guide is created to enforce a consistent single person coding style f
 
 ###Blocks
 
-- Use **braces** for all multi-line blocks. The opening brace starts at the same line.
+- Use **braces** for all blocks. The opening brace starts at the same line.
 	
 		// bad
 		if (foo)
@@ -172,7 +171,7 @@ This style guide is created to enforce a consistent single person coding style f
 - Use **strict** equality comparisons. The == and != operators do type coercion before comparing, which can mask type errors. It is best to not use == and != and to always **use the strict === and !== operators** instead.
 
 ### Comments
-- Use small comments using **//** notation **on top** of the code. Do not use trailing comments. 
+- Use small **meaningful** comments using **//** notation **on top** of the code. Do not use trailing comments. 
 
 		// bad
 		var foo = 'bar'; // assign 'bar' value to foo variable
@@ -225,7 +224,7 @@ This style guide is created to enforce a consistent single person coding style f
 ### Quality tools
 
 - Code linters:
-	- Sonar (Default)
+	- Sonar (Mandatory)
 		- [Philips Sonar Javascript profile](https://github.com/tclaeys/test/blob/master/quality-profiles/sonar-philips-javascript-profile.xml).
 	- JSHint
 		- [Philips JSHint profile](https://github.com/tclaeys/test/blob/master/quality-profiles/philips.jshintrc.json)   
@@ -244,7 +243,7 @@ Avoid polluting the global scope using global variables. A project may use globa
 ### Client side templating
 When working with large chunks of strings for HTML generation, use client-side templating to separate concerns (HTML outside JS code) and read-ability. Consider performance impact when choosing for client side templating. Try to pre-compiling templates server-side, before handing them to the browser.
 
-The **{} Mustache** templating syntax is preferred. It's chosen for it's minimalistic approach, requiring to have most logic in models keeping the templates clean. Mustache is widely adopted and supports besides Javascript, most modern server-side languages.  
+The **{} Mustache** templating syntax is preferred. It's chosen for it's minimalistic approach, requiring to have most logic in models keeping the templates clean. Mustache is widely adopted and supports besides Javascript, most modern server-side languages.  > Put text that Handlebars may be used as well on top of...
 
 
 ##Resources
