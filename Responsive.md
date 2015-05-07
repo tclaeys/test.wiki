@@ -30,8 +30,8 @@ Until all mayor browsers are supporting the HTML5 native`<picture>` and `srcset`
 
 
 ##Feature detection
-- Use feature detection over using browser sniffing techniques.
-- Use CSS conditional classes technique in order to support old IE versions. 
+- Use feature detection over using browser sniffing techniques. > USe Modernizr.
+- Use CSS conditional classes technique in order to support old IE versions. > Put samples
 
 
 
