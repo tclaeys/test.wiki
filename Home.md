@@ -1,6 +1,5 @@
 # Philips Digital front-end coding guidelines
 
-## Introduction
 This document is aimed for anyone involved in the process of building Philips websites. It contains front-end coding standards, guidelines and best practices to define consistency and ease of maintenance.
 
 ## Topics
