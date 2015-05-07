@@ -1,6 +1,6 @@
 #Responsive
 
-##Introduction
+Responsive design techniques should be employed to ensure that we build a flexible experience that looks good at all reasonable viewport sizes.
 
 ##Mobile first
 - Make sure your pages are mobile-friendly and touch zooming is enabled, by using the following tag in the head:
