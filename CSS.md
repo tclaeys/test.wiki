@@ -13,7 +13,7 @@ This style guide is created to enforce a consistent single person coding style f
 			
 		}
 
-- Use a **dash** (-) as a delimiter to separate words.
+- Use **kebab-case** as a delimiter to separate words.
 
 		// bad
 		.containerHeader {
