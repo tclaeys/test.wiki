@@ -242,7 +242,7 @@ Avoid polluting the global scope using global variables. A project may use globa
 ### Client side templating
 When working with large chunks of strings for HTML generation, use client-side templating to separate concerns (HTML outside JS code) and read-ability. Consider performance impact when choosing for client side templating. Try to pre-compiling templates server-side, before handing them to the browser.
 
-The **{} Mustache** templating syntax is preferred. It's chosen for it's minimalistic approach, requiring to have most logic in models keeping the templates clean. Mustache is widely adopted and supports besides Javascript, most modern server-side languages.  > Put text that Handlebars may be used as well on top of...
+The **{} Mustache** templating _syntax_ is preferred. It's chosen for it's minimalistic approach, requiring to have most logic in models keeping the templates clean. Mustache is widely adopted and supports besides Javascript, most modern server-side languages. If you need a more control, use Handlebars instead which is partially compatible with the Mustache syntax.
 
 
 ##Resources
@@ -250,6 +250,7 @@ https://github.com/airbnb/javascript
 https://github.com/rwaldron/idiomatic.js
 http://contribute.jquery.org/style-guide/js/
 https://mustache.github.io/mustache.5.html
+http://handlebarsjs.com/
 
 
 
