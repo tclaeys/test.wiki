@@ -5,7 +5,7 @@
 ### Introduction
 This style guide is created to enforce a consistent single person coding style for CSS in a project. **New projects** should adhere to this style unless the project demands a different style due to vendor / framework related code. Key is always to be consistent with the style of the project code.
 
-###Name conventions
+###Naming conventions
 
 - Use **lowercase** when naming classes.
 
@@ -42,6 +42,8 @@ This style guide is created to enforce a consistent single person coding style f
 			padding-left: 10px;
 		}
 	
+### Comments
+- TODO
 
 ### Quality tools
 
@@ -51,6 +53,10 @@ This style guide is created to enforce a consistent single person coding style f
 	- TODO: add link to the Philips .EditorConfig file.
 
 ##Best practices
+
+- Only use class selectors for styling (Do not use ID selectors!)
+- Use as much as possible class based styling (over tag selectors), separating markup (structure) from styling. This allows flexibility of reorganizing the HTML markup without affecting the styling. Always apply this technique on sensitive SEO markup elements, such as headers (h1-h6).
+- Use !important for state only (this includes overriding inline CSS values set by JavaScript)
 
 ###Style encapsulation
 
@@ -79,11 +85,10 @@ This style guide is created to enforce a consistent single person coding style f
 	- [SMACSS](https://smacss.com/)
 	- [BEM](https://en.bem.info/)
 
-###CCS3
-- Leverage the CSS3 capabilities as much as possible. Be aware to provide proper fallback for older browsers using a graceful degradation approach.
+###CSS3
+- Leverage the CSS3 capabilities as much as possible. Be aware to provide proper fallback for older browsers using a graceful degradation approach. Consider using auto prefixing via build-tooling.
 
 ###Performance
-
 - Avoid using star `*` CSS selector, as it might impact the UI rendering performance.
 - Limit the hierarchy levels (max 5) within CSS selectors.
 
