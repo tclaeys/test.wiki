@@ -4,6 +4,9 @@
 
 ##HTML5
 - Use HTML5 doctype.
+
+		<!DOCTYPE html>
+
 - Use proper semantic HTML5 markup. It's recommended to use a strict heading hierarchy structure (Single H1), using the legacy (X)HTML document outline approach.
 - Use only those parts of HTML5 that are unobtrusive and have fall backs.
 
