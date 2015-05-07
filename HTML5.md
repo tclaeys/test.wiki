@@ -23,7 +23,7 @@
 		</section>
 
 - Add structure to your content using microdata markup. Use preferred [schema.org vocabulary](http://www.schema.org). 
-- Use only those parts of HTML5 that are unobtrusive and have fall backs. [See Feature detection](Responsive)
+- Use only those parts of HTML5 that are unobtrusive and have fall backs. [See: Feature detection](Responsive#feature-detection)
 
 ##Tools
 - [HTML validator](https://validator.w3.org/)
