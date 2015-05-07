@@ -2,7 +2,6 @@
 
 ##Style guide
 
-### Introduction
 This style guide is created to enforce a consistent single person coding style for CSS in a project. **New projects** should adhere to this style unless the project demands a different style due to vendor / framework related code. Key is always to be consistent with the style of the project code.
 
 ###Naming conventions
