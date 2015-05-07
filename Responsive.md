@@ -28,6 +28,9 @@ Until all mayor browsers are supporting the HTML5 native`<picture>` and `srcset`
 	    </noscript>
 	</span>
 
+##Layout
+- Use a CSS grid system
+- Breakpoints
 
 ##Feature detection
 - Use feature detection over using browser sniffing techniques. > USe Modernizr.
