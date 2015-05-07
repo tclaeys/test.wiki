@@ -1,6 +1,6 @@
 #Device and browser support
 
-Responsive design techniques should be employed to ensure that we build a flexible experience that looks good at all reasonable viewport sizes, not just specific device dimensions. The experience should be tested in the following browsers and devices:
+See a list of browsers and devices below.
 
 ##Current
 
